@@ -1,0 +1,34 @@
+.success-title {
+	font-size: 26px;
+	font-weight: 300;
+	color: #1a5336;
+	margin-bottom: 12px;
+}
+
+.success-message {
+	font-size: 15px;
+	color: #555;
+	margin-bottom: 30px;
+}
+
+.btn-exit {
+	background-color: #008a00;
+	color: white;
+	border: 2px solid #008a00;
+	padding: 10px 50px;
+	font-size: 16px;
+	border-radius: 4px;
+	cursor: pointer;
+	min-width: 250px;
+	transition: all 0.3s;
+}
+
+.btn-exit:hover {
+	background-color: #006600;
+	border-color: #006600;
+}
+
+.success-box {
+	text-align: center;
+	padding: 40px 60px;
+}

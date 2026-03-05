@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reset your Password</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <header class="main-header">
+        <img src="content/td-logo.png" alt="TD Bank Logo" class="logo">
+        <svg class="lock-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white">
+            <path d="M12 2C9.79 2 8 3.79 8 6v2H7c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h10c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2h-1V6c0-2.21-1.79-4-4-4zm0 2c1.1 0 2 .9 2 2v2h-4V6c0-1.1.9-2 2-2z"/>
+        </svg>
+    </header>
+    
+    <div class="reset-title">Reset your Password</div>
+    
+    <div class="container">
+        <section class="content-wrapper">
+            <h2>Verify it's you</h2>
+            <p class="description">
+                To help you reset your password, we need to verify it's you. Please provide your Username or Access Card number and security profile phone number.
+            </p>
+            
+            <main class="verify-section">
+                <form id="verifyForm">
+                    <div class="form-group">
+                        <label for="username">Enter your Username or Access Card number</label>
+                        <input type="text" id="username" name="username" required autocomplete="off">
+                        <small class="input-hint" id="usernameHint"></small>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phoneNumber">Enter your security profile phone number</label>
+                        <div class="phone-input-group">
+                            <select id="countryCode" name="countryCode">
+                                <option value="+1" selected>CA + 1</option>
+                                <option value="+1">US + 1</option>
+                                <option value="+44">UK + 44</option>
+                                <option value="+61">AU + 61</option>
+                            </select>
+                            <input type="tel" id="phoneNumber" name="phoneNumber" placeholder="Phone number" required>
+                        </div>
+                    </div>
+                </form>
+            </main>
+            
+            <div class="button-group">
+                <button type="button" class="btn btn-cancel" form="verifyForm">Cancel</button>
+                <button type="submit" class="btn btn-submit" form="verifyForm" disabled>Submit</button>
+            </div>
+        </section>
+    </div>
+    
+    <footer class="main-footer">
+        <div class="footer-links">
+            <span>Privacy and Security</span>
+            <span>Legal</span>
+            <span>Accessibility</span>
+            <span>Manage online experience</span>
+        </div>
+    </footer>
+    
+    <script src="index.js"></script>
+</body>
+</html>

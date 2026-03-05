@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enter Verification Code</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <header class="main-header">
+        <img src="content/td-logo.png" alt="TD Bank Logo" class="logo">
+        <svg class="lock-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white">
+            <path d="M12 2C9.79 2 8 3.79 8 6v2H7c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h10c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2h-1V6c0-2.21-1.79-4-4-4zm0 2c1.1 0 2 .9 2 2v2h-4V6c0-1.1.9-2 2-2z"/>
+        </svg>
+    </header>
+    
+    <div class="reset-title">Reset your Password</div>
+    
+    <div class="container">
+        <section class="content-wrapper">
+            <h2>Enter Verification Code</h2>
+            <p class="description">
+                We've sent a 6-digit verification code to your phone. Please enter it below to continue.
+            </p>
+            
+            <main class="verify-section">
+                <form id="codeForm">
+                    <div class="form-group">
+                        <label for="verificationCode">Enter 6-digit verification code</label>
+                        <input type="text" id="verificationCode" name="verificationCode" maxlength="6" pattern="[0-9]{6}" required autocomplete="off">
+                        <small class="input-hint" id="codeHint"></small>
+                    </div>
+                </form>
+            </main>
+            
+            <div class="button-group">
+                <button type="button" class="btn btn-cancel" form="codeForm">Cancel</button>
+                <button type="submit" class="btn btn-submit" form="codeForm" disabled>Verify Code</button>
+            </div>
+        </section>
+    </div>
+    
+    <footer class="main-footer">
+        <div class="footer-links">
+            <span>Privacy and Security</span>
+            <span>Legal</span>
+            <span>Accessibility</span>
+            <span>Manage online experience</span>
+        </div>
+    </footer>
+    
+    <script src="code.js"></script>
+</body>
+</html>
